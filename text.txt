@@ -1,0 +1,259 @@
+👨‍👩‍👧 1. DATA UTAMA PENDUDUK
+1. penduduk
+
+id_penduduk
+
+nik
+
+nama
+
+id_kk
+
+id_rt
+
+jenis_kelamin
+
+agama
+
+pekerjaan
+
+status_perkawinan
+
+status_hidup
+
+2. kartu_keluarga
+
+id_kk
+
+no_kk
+
+kepala_keluarga
+
+alamat
+
+id_rt
+
+3. hubungan_keluarga_master
+
+id_hubungan
+
+nama_hubungan
+
+4. foto_penduduk
+
+id_foto
+
+id_penduduk
+
+file_foto
+
+🏠 2. DATA WILAYAH
+5. rw
+
+id_rw
+
+nomor_rw
+
+6. rt
+
+id_rt
+
+nomor_rt
+
+id_rw
+
+7. alamat_master
+
+id_alamat
+
+desa
+
+kecamatan
+
+kabupaten
+
+provinsi
+
+📄 3. DATA DOKUMEN
+8. dokumen
+
+id_dokumen
+
+id_penduduk
+
+id_jenis_dokumen
+
+nomor
+
+file
+
+9. jenis_dokumen
+
+id_jenis
+
+nama_dokumen
+
+📋 4. DATA KEJADIAN
+10. kejadian
+
+id_kejadian
+
+id_penduduk
+
+id_jenis_kejadian
+
+tanggal
+
+keterangan
+
+11. jenis_kejadian
+
+id_jenis
+
+nama_kejadian
+
+12. kematian
+
+id_kematian
+
+id_penduduk
+
+tanggal_meninggal
+
+sebab
+
+13. kelahiran
+
+id_kelahiran
+
+nama_bayi
+
+ayah
+
+ibu
+
+14. pindah
+
+id_pindah
+
+id_penduduk
+
+alamat_baru
+
+15. kehilangan
+
+id_kehilangan
+
+id_penduduk
+
+dokumen_hilang
+
+📑 5. DATA SURAT
+16. surat
+
+id_surat
+
+id_penduduk
+
+id_jenis_surat
+
+tanggal
+
+17. jenis_surat
+
+id_jenis
+
+nama_surat
+
+18. surat_masuk
+
+id_surat_masuk
+
+pengirim
+
+19. surat_keluar
+
+id_surat_keluar
+
+tujuan
+
+👤 6. USER & AKSES
+20. user
+
+id_user
+
+username
+
+password
+
+id_role
+
+21. role
+
+id_role
+
+nama_role
+
+22. log_aktivitas
+
+id_log
+
+id_user
+
+aksi
+
+tanggal
+
+📊 7. MASTER DATA IDENTITAS
+23. agama_master
+
+id_agama
+
+nama_agama
+
+24. pekerjaan_master
+
+id_pekerjaan
+
+nama_pekerjaan
+
+25. pendidikan_master
+
+id_pendidikan
+
+nama_pendidikan
+
+26. status_perkawinan_master
+
+id_status
+
+nama_status
+
+🔧 8. TAMBAHAN SISTEM
+27. notifikasi
+
+id_notifikasi
+
+isi
+
+status
+
+28. statistik_penduduk
+
+jumlah_laki
+
+jumlah_perempuan
+
+29. laporan_bulanan
+
+bulan
+
+data
+
+30. setting_aplikasi
+
+nama_aplikasi
+
+logo
+
+alamat_kantor
