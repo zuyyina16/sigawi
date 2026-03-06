@@ -17,6 +17,7 @@ use App\Http\Controllers\kkController;
 use App\Http\Controllers\PekerjaanController;
 use App\Http\Controllers\PendidikanController;
 use App\Http\Controllers\PendudukController;
+use App\Http\Controllers\PindahController;
 use App\Http\Controllers\ProvinsiController;
 use App\Http\Controllers\RTController;
 use App\Http\Controllers\RWController;
@@ -52,12 +53,10 @@ Route::prefix('kejadian')->group(function () {
     Route::resource('kelahiran', KelahiranController::class);
     Route::resource('kematian', KematianController::class);
     Route::resource('kehilangan', KehilanganController::class);
+    Route::resource('penduduk_keluar', PindahController::class);
+    Route::get('/penduduk/search', [PindahController::class, 'searchPenduduk'])->name('penduduk_keluar.searchPenduduk');
 
-
-
-    Route::get('/pindah', function () {
-        return view('pindah.index');
-    })->name('pindah');
+    
 
 
 });

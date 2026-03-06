@@ -734,7 +734,7 @@
         <div x-show="open" x-collapse>
             <a href="{{ route('kelahiran.index') }}" class="submenu-item block">Kelahiran</a>
             <a href="{{ route('kematian.index') }}" class="submenu-item block">Kematian</a>
-            <a href="{{ route('pindah') }}" class="submenu-item block">Pindah</a>
+            <a href="{{ route('penduduk_keluar.index') }}" class="submenu-item block">Pindah</a>
             <a href="{{ route('kehilangan.index') }}" class="submenu-item block">Kehilangan</a>
             <a href="" class="submenu-item block">Riwayat Kejadian</a>
         </div>
