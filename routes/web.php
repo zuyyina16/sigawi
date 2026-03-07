@@ -19,6 +19,7 @@ use App\Http\Controllers\PendidikanController;
 use App\Http\Controllers\PendudukController;
 use App\Http\Controllers\PindahController;
 use App\Http\Controllers\ProvinsiController;
+use App\Http\Controllers\RoleController;
 use App\Http\Controllers\RTController;
 use App\Http\Controllers\RWController;
 use App\Http\Controllers\StatusKawinController;
@@ -94,9 +95,7 @@ Route::prefix('user')->group(function () {
         return view('user.index');
     })->name('user');
 
-    Route::get('/role', function () {
-        return view('role.index');
-    })->name('role');
+    Route::resource('role', RoleController::class);
 
     Route::get('/log', function () {
         return view('log_aktivitas.index');

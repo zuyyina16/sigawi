@@ -796,7 +796,7 @@
 
         <div x-show="open" x-collapse>
             <a href="{{ route('user') }}" class="submenu-item block">Data User</a>
-            <a href="{{ route('role') }}" class="submenu-item block">Role</a>
+            <a href="{{ route('role.index') }}" class="submenu-item block">Role</a>
             <a href="{{ route('log_aktivitas') }}" class="submenu-item block">Log Aktivitas</a>
         </div>
     </div>
